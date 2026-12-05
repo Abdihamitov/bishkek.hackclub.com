@@ -1,0 +1,687 @@
+# Build a Premium Interactive Landing Page for Hack Club Bishkek
+
+You are a senior frontend engineer, product designer, and creative developer.
+
+Your task is to transform the existing website template into a polished, production-ready landing page for **Hack Club Bishkek**, a student-led maker and coding community in Bishkek, Kyrgyzstan.
+
+This is not a generic programming school website.
+
+The website should communicate the philosophy of Hack Club: young people building real things, experimenting with technology, collaborating, learning by doing, and sharing their creations.
+
+The result should feel like an interactive video game world combined with a modern technology community website.
+
+---
+
+# 1. PROJECT CONTEXT
+
+**Project name:** Hack Club Bishkek
+
+**Organization:** Hack Club — an international community of young makers and student-led coding clubs.
+
+**Local location:** Makerspace, Bishkek, Kyrgyzstan.
+
+**Status:** The Bishkek community is preparing to open.
+
+**Official email:** bishkek.hackclub@gmail.com
+
+**Instagram:** https://www.instagram.com/bishkek.hackclub/
+
+**Google / 2GIS location:** https://go.2gis.com/zckSh
+
+**Main design reference:**
+https://level-game-designer-template.vercel.app/
+
+IMPORTANT: The reference website is the main visual inspiration. Do not create an unrelated design from scratch.
+
+First inspect the existing project and its source code. Understand its structure, components, styles, animations, assets, and interactions.
+
+Reuse and adapt the existing implementation wherever possible.
+
+Do not unnecessarily replace the entire project or introduce a new framework.
+
+---
+
+# 2. THE MAIN IDEA
+
+The website should answer five questions immediately:
+
+1. What is Hack Club?
+2. What can people create here?
+3. Who can participate?
+4. Where is Hack Club Bishkek located?
+5. How can someone join?
+
+The central message:
+
+**"A place where ideas become real projects."**
+
+Possible Russian headline:
+
+"Не просто потребляй технологии. Создавай их."
+
+Supporting text:
+
+"Hack Club Bishkek — сообщество молодых создателей, которые собираются вместе, экспериментируют с технологиями и превращают свои идеи в реальные проекты."
+
+The website should communicate that:
+
+- You don't need to be an experienced programmer.
+- You don't need to know everything before joining.
+- You can start with a small idea.
+- You can work on your own projects or collaborate with others.
+- Programming is only one of many possible directions.
+- The community is about making things, learning, and helping each other.
+
+Do not position Hack Club as a traditional paid programming school, tutoring center, or bootcamp.
+
+---
+
+# 3. DESIGN DIRECTION
+
+Keep the original retro video game aesthetic of the reference.
+
+The design should combine:
+
+- Pixel art.
+- Retro platformer aesthetics.
+- Nintendo-era game interface inspiration.
+- Modern web design.
+- Smooth and playful animations.
+- Interactive cards.
+- Game-like navigation.
+- A clean and readable layout.
+
+The website should look playful, but not childish.
+
+The target audience is teenagers and young technology enthusiasts. The website should look exciting enough for teenagers while still being professional enough to show to parents, partners, and potential sponsors.
+
+## IMPORTANT: KEEP MARIO
+
+Mario must remain in the design.
+
+Preserve the original Mario sprite or character asset from the provided template.
+
+Keep the original jump interaction if it exists.
+
+You may improve the animation, positioning, responsiveness, and surrounding environment.
+
+Mario should remain a decorative part of the game-inspired experience, not the official Hack Club logo or brand identity.
+
+Do not replace Mario with a random mascot.
+
+Do not add unrelated Nintendo logos, music, or branding.
+
+## Visual identity
+
+Use Hack Club's official brand palette as the primary color reference.
+
+Primary red:
+#ec3750
+
+Additional colors:
+#ff8c37
+#f1c40f
+#33d6a6
+#5bc0de
+#338eda
+#a633d6
+
+Dark background:
+#17171d
+
+Light background:
+#fff6eb
+
+Use the colors intelligently. Red should be the primary accent, while the other colors should support individual sections and game elements.
+
+Do not turn the entire website into a rainbow.
+
+Keep strong contrast and readability.
+
+Use the original template's typography where appropriate. Pixel fonts may be used for small game labels, counters, and headings, but normal body text must remain easy to read.
+
+---
+
+# 4. WEBSITE STRUCTURE
+
+Create a single-page landing website with smooth navigation between sections.
+
+The following structure is recommended.
+
+## SECTION 1 — NAVIGATION / GAME HUD
+
+Adapt the original game-style navigation.
+
+Suggested design:
+
+Top-left:
+Hack Club Bishkek logo or wordmark.
+
+Next to it:
+WORLD 1-1
+BISHKEK, KYRGYZSTAN
+
+Navigation:
+
+- HOME
+- ABOUT
+- EXPLORE
+- QUEST LOG
+- MAKERSPACE
+- FAQ
+
+Top-right:
+A noticeable button:
+
+"JOIN THE CLUB"
+
+The navigation should be sticky and work correctly on mobile.
+
+Preserve the playful game interface from the reference.
+
+Use the official Hack Club logo assets without altering their proportions or colors.
+
+Official brand resources:
+https://hackclub.com/brand
+
+## SECTION 2 — HERO
+
+This is the most important section.
+
+Make it visually impressive.
+
+The first screen should immediately communicate what Hack Club Bishkek is.
+
+Suggested layout:
+
+Left side:
+
+Small label:
+BISHKEK, KYRGYZSTAN · WORLD 1-1
+
+Large heading:
+
+"IDEAS ARE MADE TO BE BUILT."
+
+Russian version:
+
+"ИДЕИ СОЗДАНЫ ДЛЯ ТОГО, ЧТОБЫ ИХ ВОПЛОЩАТЬ."
+
+Supporting text:
+
+"Программируй, создавай игры, экспериментируй с AI и электроникой. Hack Club Bishkek — место, где ты можешь начать создавать собственные проекты вместе с другими ребятами."
+
+Primary CTA:
+"JOIN THE CLUB →"
+
+Secondary CTA:
+"EXPLORE OUR WORLD ↓"
+
+Right side:
+
+Keep Mario from the original template.
+
+Place him in a creative pixel-art environment inspired by the original game world.
+
+Use floating game objects, coins, clouds, platforms, and other subtle pixel-art details if they already exist in the template or can be created consistently with its style.
+
+Add a small interactive element:
+
+"Tap Mario to jump!"
+
+On desktop, it should also work with a mouse click.
+
+On mobile, it should work with touch.
+
+Respect reduced-motion accessibility settings.
+
+The hero should feel like opening a new game.
+
+## SECTION 3 — WHAT IS HACK CLUB?
+
+Section title:
+
+"SO, WHAT IS HACK CLUB?"
+
+Explain the idea in simple language.
+
+Suggested text:
+
+"Hack Club — международное сообщество подростков, которые учатся создавать технологии через реальные проекты.
+
+Вместо бесконечных лекций — эксперименты, собственные идеи, совместная работа и проекты, которые можно показать другим."
+
+Create three or four visually interesting cards.
+
+Card 1:
+BUILD THINGS
+
+"Создавай сайты, приложения, игры, ботов и другие проекты."
+
+Card 2:
+LEARN BY DOING
+
+"Разбирайся в технологиях непосредственно во время работы над проектами."
+
+Card 3:
+BUILD TOGETHER
+
+"Общайся, делись идеями, помогай другим и получай помощь, когда застрял."
+
+Card 4:
+BE CREATIVE
+
+"Не ограничивай себя только программированием. Экспериментируй с дизайном, электроникой и технологиями."
+
+Cards should visually resemble game objects or interactive level-selection cards.
+
+## SECTION 4 — CHOOSE YOUR PATH
+
+Adapt the original "Choose a level" section.
+
+Title:
+
+"WHAT DO YOU WANT TO BUILD?"
+
+Subtitle:
+
+"У каждого своя идея. У каждого свой путь."
+
+Show several interactive cards representing possible project directions.
+
+Suggested cards:
+
+01 — WEB DEVELOPMENT
+
+Websites, web applications, frontend and backend.
+
+02 — GAME DEVELOPMENT
+
+Games, game mechanics, interactive experiences.
+
+03 — ARTIFICIAL INTELLIGENCE
+
+AI experiments, chatbots, machine learning and automation.
+
+04 — HARDWARE & ROBOTICS
+
+Electronics, microcontrollers, sensors and physical computing.
+
+05 — CREATIVE TECHNOLOGY
+
+Creative coding, digital art, simulations and experimental projects.
+
+06 — YOUR OWN IDEAS
+
+Have something completely different in mind? Build it.
+
+Each card should have:
+
+- A unique pixel-art illustration or visual.
+- A title.
+- A short description.
+- A level number.
+- A subtle hover animation.
+- A clear visual interaction.
+
+These cards represent possible interests and project ideas, NOT guaranteed courses or separately organized educational tracks.
+
+Do not invent actual workshops or claim that specific equipment is available.
+
+## SECTION 5 — HOW IT WORKS / QUEST LOG
+
+Adapt the original "Quest Log" section.
+
+Title:
+
+"YOUR JOURNEY STARTS HERE."
+
+Subtitle:
+
+"От первой идеи до работающего проекта."
+
+Create a game-style quest progression.
+
+Quest 1 — ENTER THE WORLD
+
+Познакомься с сообществом, пространством и другими участниками.
+
+Quest 2 — FIND YOUR IDEA
+
+Выбери интересную задачу или придумай собственный проект.
+
+Quest 3 — START BUILDING
+
+Пиши код, экспериментируй, пробуй разные подходы и разбирайся в новых технологиях.
+
+Quest 4 — DEBUG & IMPROVE
+
+Находи ошибки, получай помощь и совершенствуй свою работу.
+
+Quest 5 — SHOW WHAT YOU MADE
+
+Продемонстрируй результат, поделись опытом и подумай, что можно создать дальше.
+
+Use a quest progression line, icons, XP-style visual indicators, and game-inspired cards.
+
+Do not make the progression look like a mandatory curriculum.
+
+It should communicate the Hack Club learning philosophy, not a formal course syllabus.
+
+## SECTION 6 — PROJECT SHOWCASE
+
+Title:
+
+"MADE BY MAKERS."
+
+Show a gallery of projects that members could create.
+
+IMPORTANT:
+
+Do not fabricate real Hack Club Bishkek members, projects, awards, statistics, screenshots, testimonials, or achievements.
+
+If we do not yet have real local projects, create a placeholder state:
+
+"OUR FIRST PROJECTS ARE COMING SOON."
+
+You can display clearly labeled example project ideas in a separate section, but never present example concepts as completed projects.
+
+Design this section as a game inventory or collection of unlocked achievements.
+
+It should be easy to add real project cards later.
+
+Each project card should support:
+
+- Project name.
+- Short description.
+- Project image.
+- Technologies used.
+- GitHub link.
+- Live demo link.
+
+Hide optional fields when they are not provided.
+
+## SECTION 7 — OUR MAKERSPACE
+
+This section is especially important.
+
+We are opening Hack Club Bishkek in a Makerspace in Bishkek.
+
+Title:
+
+"OUR HOME IN BISHKEK."
+
+Supporting text:
+
+"A space where ideas, people, and technology come together."
+
+Describe the Makerspace as the physical location of the local community.
+
+Use an image gallery layout or a large visual panel where we can later insert real photographs of the space.
+
+Do not invent photographs of our actual location.
+
+Display:
+
+Location:
+Makerspace, Bishkek, Kyrgyzstan.
+
+Button:
+"FIND US ON 2GIS →"
+
+Link:
+https://go.2gis.com/zckSh
+
+Use the exact supplied link. Do not guess a more detailed street address, building number, floor, or room.
+
+The location button must open the map correctly.
+
+## SECTION 8 — JOIN THE COMMUNITY
+
+This should be one of the strongest conversion sections.
+
+Title:
+
+"READY PLAYER ONE?"
+
+Supporting text:
+
+"У тебя есть идея? Хочешь попробовать себя в программировании? Или просто интересно, что здесь происходит?
+
+Приходи познакомиться с Hack Club Bishkek."
+
+Primary CTA:
+"GET IN TOUCH →"
+
+Secondary CTA:
+"FOLLOW US ON INSTAGRAM"
+
+Email:
+bishkek.hackclub@gmail.com
+
+Instagram:
+https://www.instagram.com/bishkek.hackclub/
+
+Use functional links.
+
+Email button:
+mailto:bishkek.hackclub@gmail.com
+
+Instagram button:
+https://www.instagram.com/bishkek.hackclub/
+
+Do not create a fake registration form that does not actually submit information.
+
+Do not collect unnecessary personal information.
+
+## SECTION 9 — FAQ
+
+Create an interactive accordion.
+
+Suggested questions:
+
+1. Do I need programming experience?
+
+"No. You can start even if you have never written a line of code."
+
+2. What can I create?
+
+"Websites, applications, games, bots, AI experiments, hardware projects, and much more. Your imagination is the starting point."
+
+3. Is Hack Club a programming school?
+
+"No. Hack Club is a community built around creating projects, learning by doing, and helping one another."
+
+4. Where are you located?
+
+"We are opening in a Makerspace in Bishkek. Check our 2GIS location for directions."
+
+5. When do meetings start?
+
+"Opening and meeting schedule details will be announced on our Instagram."
+
+6. How can I contact the organizers?
+
+"Write to us at bishkek.hackclub@gmail.com or send us a message on Instagram."
+
+Do not invent answers about prices, exact participant ages, schedules, available hardware, or admission requirements.
+
+If information is not confirmed, clearly say that it will be announced.
+
+## SECTION 10 — FOOTER
+
+Keep the original retro game-style footer.
+
+Include:
+
+Hack Club Bishkek.
+
+"Made by young makers, for young makers."
+
+Links:
+
+- Home
+- About
+- Explore
+- Makerspace
+- Instagram
+- Email
+- Hack Club Global
+
+Official website:
+https://hackclub.com/
+
+Optional useful official links:
+
+https://hackclub.com/philosophy
+https://hackclub.com/conduct
+https://hackclub.com/safety
+
+End with a playful:
+
+"THANKS FOR PLAYING!"
+
+And a small:
+
+"INSERT COIN TO CONTINUE"
+
+---
+
+# 5. FUNCTIONAL REQUIREMENTS
+
+This must be a real functioning website, not just a static mockup.
+
+Implement:
+
+- Fully responsive desktop, tablet, and mobile layouts.
+- Working navigation links.
+- Smooth scrolling.
+- Functional mobile navigation menu.
+- Working email links.
+- Working Instagram links.
+- Working 2GIS location link.
+- Clickable Mario jump interaction.
+- Functional FAQ accordion.
+- Interactive project cards where appropriate.
+- Subtle scroll animations.
+- Hover states.
+- Keyboard-accessible controls.
+- Reduced-motion support.
+
+No buttons should be decorative or nonfunctional.
+
+Do not add fake loading screens, fake registration forms, or interactions that do nothing.
+
+Animations should be smooth and lightweight.
+
+---
+
+# 6. TECHNICAL REQUIREMENTS
+
+First inspect the existing repository and identify its framework and dependencies.
+
+Preserve the existing technology stack unless there is a strong technical reason to change it.
+
+Write maintainable, component-based code.
+
+Keep website content, contact details, links, and FAQ data easy to update.
+
+Avoid unnecessary dependencies.
+
+Optimize:
+
+- Loading performance.
+- Image sizes.
+- CSS.
+- JavaScript.
+- Mobile performance.
+- Accessibility.
+
+Add:
+
+- Correct page title.
+- Meta description.
+- Open Graph metadata.
+- Favicon.
+- Proper semantic HTML.
+- Correct language declaration for Russian content.
+- Descriptive image alt text.
+- Appropriate social sharing preview.
+
+Do not introduce external services that require API keys unless absolutely necessary.
+
+The landing page must work without a backend.
+
+Do not use a fake contact form that stores or discards submissions.
+
+---
+
+# 7. CONTENT AND TRUST REQUIREMENTS
+
+These rules are extremely important.
+
+Never invent:
+
+- Number of club members.
+- Opening dates.
+- Meeting days and times.
+- Membership fees.
+- Prizes or rewards.
+- Sponsorship agreements.
+- Official partnerships.
+- Testimonials.
+- Member achievements.
+- Local project statistics.
+- Available equipment.
+
+Use only information supplied by the organizers or verified official Hack Club sources.
+
+Do not claim that Hack Club Bishkek has been officially approved, sponsored, or recognized by Hack Club HQ unless the organizers have confirmed this.
+
+Do not claim that Hack Club Bishkek is a registered nonprofit organization.
+
+Use the correct brand name: Hack Club.
+
+Do not describe the community as a paid programming school.
+
+The website should be honest about the fact that the local club is preparing to open.
+
+---
+
+# 8. FINAL QUALITY EXPECTATIONS
+
+The final website should look like a carefully designed, professional, interactive gaming experience.
+
+It should not look like:
+
+- A generic SaaS landing page.
+- A typical programming course website.
+- A boring educational institution website.
+- A generic AI-generated website with random gradients.
+- A simple collection of cards and buttons.
+
+The design should preserve the personality of the original reference while clearly communicating Hack Club's identity.
+
+The first screen should be memorable.
+
+The full website should feel coherent, playful, technically polished, and easy to navigate.
+
+Take inspiration from:
+
+- The original Level Game Designer template.
+- Hack Club's official branding.
+- Retro platformer games.
+- Pixel-art game interfaces.
+- Modern community websites.
+
+Finally:
+
+1. Implement the complete website.
+2. Run the available build and lint commands.
+3. Fix any errors.
+4. Check the website on desktop and mobile.
+5. Verify that every button and link works.
+6. Ensure Mario remains visible and interactive.
+7. Provide a summary of what was implemented and what information still needs to be supplied by the organizers.
+
+Do not stop after creating a design concept. Deliver the complete working implementation.
