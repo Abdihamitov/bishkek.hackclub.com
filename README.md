@@ -4,7 +4,7 @@ A production-ready, single-page landing site for **Hack Club Bishkek**, a studen
 
 The design combines a retro platformer interface with Hack Club's brand palette: pixel typography, chunky hard-shadow cards, game HUD navigation, a playable Mario corner, a quest log, and an inventory-style project showcase.
 
-**Live deployment:** [hack-club-bishkek.vercel.app](https://hack-club-bishkek.vercel.app/)
+**Live deployment:** [hack-club-bishkek.vercel.app](https://bishkek.dino.icu/)
 
 ---
 
